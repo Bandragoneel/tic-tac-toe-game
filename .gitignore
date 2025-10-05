@@ -1,0 +1,6 @@
+*.o
+*.out
+game_log.txt
+tictactoe
+game
+game.o
